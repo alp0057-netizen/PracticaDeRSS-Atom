@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>F1 Insiders 2026</title>
+    <link />
+    <description>Novedades sobre la nueva era de motores y el mundial de F1 2026.</description>
+    <language>es</language>
+    <pubDate>Mon, 27 Apr 2026 08:20:04 GMT</pubDate>
+    <lastBuildDate>Mon, 27 Apr 2026 08:44:27 GMT</lastBuildDate>
+    <generator>Absolute RSS Editor</generator>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Clasificación Mundial 2026: Así va la lucha por el título</title>
+      <link>https://f1news-insider.com/estadisticas/mundial-pilotos-constructores-tras-gp-espana</link>
+      <description>Repaso detallado a los puntos de todos los pilotos tras el primer tercio de la temporada más igualada de la década.</description>
+      <category>Estadísticas</category>
+      <guid isPermaLink="false">BD4DE706-55E5-4CEF-84AA-F2C77102B001</guid>
+      <pubDate>Mon, 27 Apr 2026 08:41:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>¿Alonso un año más? Aston Martin prepara la renovación</title>
+      <link>https://f1news-insider.com/mercado/fernando-alonso-renovacion-aston-martin-2027</link>
+      <description>Los rumores en el paddock sugieren que el asturiano firmará hasta 2027 para exprimir los nuevos combustibles sostenibles.</description>
+      <category>Rumores</category>
+      <guid isPermaLink="false">F7CEC667-E502-4E2F-9A86-EA1B6B5029C4</guid>
+      <pubDate>Mon, 27 Apr 2026 08:41:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hamilton y su búsqueda del octavo título con Ferrari</title>
+      <link>https://f1news-insider.com/pilotos/lewis-hamilton-ferrari-objetivo-mundial</link>
+      <description>Lewis Hamilton asegura que el coche rojo es "el más especial que ha conducido" tras su segunda victoria del año.</description>
+      <category>Pilotos</category>
+      <guid isPermaLink="false">E9DE8068-E04D-4FAC-9A3D-01B16AD17FB1</guid>
+      <pubDate>Mon, 27 Apr 2026 08:40:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>El fin del MGU-H: ¿Cómo funcionan los nuevos motores?</title>
+      <link>https://f1news-insider.com/tecnica/motores-2026-analisis-potencia-electrica</link>
+      <description>Analizamos cómo la nueva normativa de 2026 ha cambiado el sonido y la entrega de potencia de los monoplazas.</description>
+      <category>Técnica</category>
+      <guid isPermaLink="false">5298BB5E-CE8D-41A2-BA4C-FA4E17A93A38</guid>
+      <pubDate>Mon, 27 Apr 2026 08:40:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Verstappen reina en el GP de España 2026</title>
+      <link>https://f1news-insider.com/2026/gp-espana/verstappen-victoria-audi-pod</link>
+      <description>Max Verstappen domina en Montmeló, pero la noticia es el primer podio de Audi en su temporada de debut.</description>
+      <category>Carreras</category>
+      <guid isPermaLink="false">4B99C464-AF4B-4F99-8790-2BB31B1C43AF</guid>
+      <pubDate>Mon, 27 Apr 2026 08:35:10 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
